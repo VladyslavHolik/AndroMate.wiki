@@ -1,4 +1,4 @@
-__AndroMate is app for making your life easier!
+_AndroMate is app for making your life easier!_
 
 ***
 
